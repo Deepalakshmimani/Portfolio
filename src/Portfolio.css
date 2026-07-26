@@ -11,6 +11,8 @@
   --accent-cyan: #06b6d4;
   --accent-purple: #8b5cf6;
   --accent-amber: #d97706;
+  --accent-green: #22c55e;
+  --accent-green-hover: #16a34a;
   
   --text-dark: #0f172a;
   --text-body: #334155;
@@ -416,7 +418,7 @@ body {
 }
 
 /* ==========================================================================
-   SECTIONS & CARDS HOVER INTERACTIONS
+   SECTIONS & CARDS
    ========================================================================== */
 
 .journey-section, .experience-section, .achievements-section {
@@ -617,7 +619,7 @@ body {
   color: var(--text-body);
 }
 
-/* Projects */
+/* Projects Section with Green GitHub Button */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -668,6 +670,39 @@ body {
   margin-bottom: 1.2rem;
   border: 1px solid #e2e8f0;
   color: var(--text-dark);
+}
+
+.project-card-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Green GitHub Pill Button */
+.github-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #23a55a;
+  color: #ffffff;
+  padding: 0.5rem 1.1rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.25s var(--ease-spring);
+  box-shadow: 0 4px 10px rgba(35, 165, 90, 0.25);
+}
+
+.github-pill-btn:hover {
+  background-color: #1c8748;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(35, 165, 90, 0.35);
+}
+
+.github-icon {
+  width: 18px;
+  height: 18px;
 }
 
 /* Grid Two Stack Cards */

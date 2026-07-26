@@ -6,7 +6,6 @@ const portfolioData = {
   role: "Software Developer",
   location: "Chennai, India",
   email: "deepalakshmimani46@gmail.com",
-  // Fixed: Direct root path works in browser without needing process.env
   localResumePath: "/Deepalakshmi_Resume.pdf",
   driveResumeUrl: "https://drive.google.com/file/d/1o51HMM6SftX7QyC0OpafwyPwC4b5UkTn/view?usp=sharing",
   cgpa: "8.51",
@@ -47,6 +46,7 @@ const portfolioData = {
     {
       title: "1. Smart Railway Ticket Booking System",
       category: "Full-Stack & Intelligent Systems",
+      githubUrl: "https://github.com/Deepalakshmimani/Smart-Railway-Reservation-System",
       description: "An end-to-end intelligent railway reservation ecosystem featuring real-time seat allocation, automated notifications, cancellation workflows, and AI assistance.",
       tags: ["Node.js", "Express.js", "React.js", "MySQL", "JWT Auth", "REST APIs", "Nodemailer"],
       highlights: "Integrated a recommendation engine for travel routes, an interactive AI chatbot for passenger assistance, dynamic concurrency-safe seat booking, instant cancellation refund logic, and automated email/mail ticket confirmations."
@@ -54,6 +54,7 @@ const portfolioData = {
     {
       title: "2. CCTV Factory Worker Clutter Detection & Alert System",
       category: "Computer Vision & Industrial IoT",
+      githubUrl: "https://github.com/Deepalakshmimani/Factory-Worker-Clustering-Detection",
       description: "Automated computer vision surveillance pipeline monitoring factory floor spatial layout and worker safety.",
       tags: ["Python", "YOLO", "OpenCV", "Custom Dataset", "Computer Vision"],
       highlights: "Extracted live CCTV feeds, implemented grid-based spatial partitioning to compute human density, and triggered automated cluttering alerts when crowd thresholds were exceeded."
@@ -61,6 +62,7 @@ const portfolioData = {
     {
       title: "3. Full-Stack E-Commerce Platform",
       category: "Full-Stack Web Development",
+      githubUrl: "https://github.com/Deepalakshmimani/mern-grocery-app",
       description: "A scalable online retail platform with complete user authentication, cart management, and payment processing UI.",
       tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT Auth"],
       highlights: "Designed modular REST APIs for inventory management, persistent shopping carts, and secure user sessions."
@@ -68,6 +70,7 @@ const portfolioData = {
     {
       title: "4. AI Text-to-Image Generator",
       category: "Generative AI & Deep Learning",
+      githubUrl: "https://github.com/Deepalakshmimani/Text-to-Image",
       description: "Generative AI web platform that synthesizes high-quality visual artwork directly from natural language prompts.",
       tags: ["Python", "Generative AI", "React.js", "REST APIs", "Deep Learning"],
       highlights: "Optimized prompt processing pipelines and integrated deep learning model APIs for rapid image generation."
@@ -75,6 +78,7 @@ const portfolioData = {
     {
       title: "5. Customer Churn Prediction System",
       category: "Machine Learning & Data Analytics",
+      githubUrl: "https://github.com/Deepalakshmimani/customer-churn-prediction",
       description: "Predictive machine learning pipeline designed to identify high-risk customer attrition for business retention.",
       tags: ["Python", "Scikit-Learn", "Pandas", "NumPy", "Data Science"],
       highlights: "Preprocessed complex customer behavioral data, performed feature engineering, and trained classification models with high accuracy."
@@ -82,10 +86,19 @@ const portfolioData = {
     {
       title: "6. Real-Time Violence & Non-Violence Detection",
       category: "Computer Vision & Deep Learning",
+      githubUrl: "https://github.com/Deepalakshmimani/violence-nonviolence-detection",
       description: "Security surveillance system classifying violent and non-violent physical interactions from live camera feeds.",
       tags: ["Python", "OpenCV", "TensorFlow", "CNN", "Deep Learning"],
       highlights: "Optimized frame-by-frame video analytical models to achieve real-time response times for public safety monitoring."
-    }
+    },
+
+    {
+    title: "7. AI-Powered Outlook Email Automation",
+    category: "Generative AI & Intelligent Automation",
+    description: "Built an intelligent email automation system that retrieves Outlook emails, generates personalized replies using Dify AI, and sends responses automatically through Microsoft Graph API.",
+    tags: ["Dify AI", "Microsoft Graph API", "FastAPI", "Python", "REST API", "LLM"],
+    highlights: "Automated end-to-end email processing with AI-generated contextual replies, significantly improving productivity and reducing response turnaround time."
+  }
   ],
   education: [
     {
@@ -385,16 +398,32 @@ export default function Portfolio() {
         <div className="projects-grid">
           {portfolioData.projects.map((proj, idx) => (
             <div key={idx} className="project-card">
-              <span className="proj-category">{proj.category}</span>
-              <h3>{proj.title}</h3>
-              <p className="proj-desc">{proj.description}</p>
-              <div className="proj-feature">
-                <strong>Key Features & Architecture: </strong> {proj.highlights}
+              <div>
+                <span className="proj-category">{proj.category}</span>
+                <h3>{proj.title}</h3>
+                <p className="proj-desc">{proj.description}</p>
+                <div className="proj-feature">
+                  <strong>Key Features & Architecture: </strong> {proj.highlights}
+                </div>
+                <div className="tag-group">
+                  {proj.tags.map((tag, tIdx) => (
+                    <span key={tIdx} className="tag tag-gray">{tag}</span>
+                  ))}
+                </div>
               </div>
-              <div className="tag-group">
-                {proj.tags.map((tag, tIdx) => (
-                  <span key={tIdx} className="tag tag-gray">{tag}</span>
-                ))}
+
+              <div className="project-card-footer">
+                <a 
+                  href={proj.githubUrl} 
+                  target="_blank" 
+                  rel="noreferrer" 
+                  className="github-pill-btn"
+                >
+                  GitHub 
+                  <svg className="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </a>
               </div>
             </div>
           ))}
