@@ -1,16 +1,46 @@
-# React + Vite
+# Software Engineering Portfolio | Deepalakshmi M.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, high-performance web portfolio showcasing software development projects, technical skills, internship experience, and academic journey. Built with **React** and **Vite** featuring modern UI micro-interactions and custom CSS animations.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[View Portfolio Live](https://deepalakshmimani.github.io) <!-- Replace with your actual deployed link (e.g. Vercel, Netlify, or GitHub Pages) -->
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Interactive Hero Section:** Personal summary, status badge, quick contact triggers, and social profile links.
+* **Journey & Resilience Story:** Personal academic timeline highlighting transition and growth in Computer Science.
+* **Technical Expertise:** Visual skill progress bars covering Languages, Core CS, Web Stack, Databases, Cloud, and Developer Tools.
+* **Featured Projects:** Showcase of full-stack systems, machine learning pipelines, and computer vision models.
+* **Internship Experience & Achievements:** Detailed impact metrics from recent industrial analytics work and academic certifications.
+* **Seamless Resume Preview & Download:** Error-free direct download setup with automatic preview fallbacks.
+* **Responsive Layout:** Dynamic navigation bar with mobile hamburger menu drawer.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js, JavaScript (ES6+), Custom CSS3
+* **Build Tool:** Vite
+* **Design & Styling:** Flexbox, CSS Grid, Modern CSS Keyframe Animations
+
+---
+
+## 💻 Local Development Setup
+
+Follow these steps to run the project locally on your machine:
+
+### Prerequisites
+* [Node.js](https://nodejs.org/) (v16 or higher)
+* [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Deepalakshmimani/portfolio.git](https://github.com/Deepalakshmimani/portfolio.git)
+   cd portfolio
