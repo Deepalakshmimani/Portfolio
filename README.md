@@ -6,7 +6,7 @@ A responsive, high-performance web portfolio showcasing software development pro
 
 ## 🚀 Live Demo
 
-[View Portfolio Live](https://deepalakshmimani.github.io) <!-- Replace with your actual deployed link (e.g. Vercel, Netlify, or GitHub Pages) -->
+[View Portfolio Live](portfolio-khaki-five-94.vercel.app) <!-- Replace with your actual deployed link (e.g. Vercel, Netlify, or GitHub Pages) -->
 
 ---
 
