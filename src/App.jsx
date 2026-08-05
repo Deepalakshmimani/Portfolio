@@ -210,7 +210,7 @@ export default function Portfolio() {
       <section id="about" className="hero-section max-width">
         <div className="hero-text">
           <div className="status-badge">
-            <span className="status-dot"></span> Available for Software Engineering Roles
+            <span className="status-dot"></span> Available for Software Engineering Roles with AI Integration 
           </div>
           <h1 className="hero-title">
             Hi, I'm <span className="gradient-text">Deepalakshmi</span>
